@@ -46,7 +46,7 @@ pip install -r requirements.txt
 
 ### Run the main script
 ```
-python main.py
+python -m src.main
 ```
 This will:
 
